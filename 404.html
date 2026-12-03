@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+// BamScale was renamed BamScaleR. Send old documentation links
+// (/BamScale/...) to the same page under /BamScaleR/.
+(function () {
+  var m = location.pathname.match(/^\/bamscale(\/.*)?$/i);
+  if (m) {
+    location.replace("/BamScaleR" + (m[1] || "/") + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>Page not found. <a href="/">Go to the home page</a>.</p>
+<p>Looking for BamScale? It has been renamed BamScaleR:
+<a href="/BamScaleR/">https://cparsania.github.io/BamScaleR/</a>.</p>
+</body>
+</html>
